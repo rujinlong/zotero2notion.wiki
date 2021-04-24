@@ -8,3 +8,5 @@ format_notion_article.py -i draft.md -r bibtex.bib -o draft.Rmd
 ```sh
 Rscript -e "rmarkdown::render('draft.Rmd', 'word_document')"
 ```
+
+Seleted references were saved to `draft.Rmd.bibtex`.
